@@ -3,6 +3,7 @@
   margin: 0 auto;
   padding: 32px;
   text-align: center;
+  overflow-y: hidden;
 }
 
 .container {
@@ -16,4 +17,5 @@
   background-color: #f3f4f6;   
   padding: 24px;             
 }
+
 
